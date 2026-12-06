@@ -3,6 +3,7 @@
 An interactive Streamlit dashboard analysing 15 years of EPRA monthly pump-price data.
 
 **Live app:** https://kenya-kerosene-clean-cooking-monitor-wkq8p3nodwc6mupeasoxqx.streamlit.app/
+**60-second walkthrough:** https://www.loom.com/share/a8bae971945c40cb9a224631661d7ea2
 
 ## What it shows
 - Kerosene prices more than doubled (+117%) between the Pre-VAT era and 2022–2026
